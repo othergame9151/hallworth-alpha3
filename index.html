@@ -1,0 +1,1339 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peter Hallworth Motors | German Car Specialist Homebush Sydney | BMW Mercedes Audi Service</title>
+    <meta name="description"
+        content="Expert German car mechanic in Homebush, Sydney Inner West. Specialist servicing for BMW, Mercedes-Benz, Audi, Volkswagen, Porsche & More. Trusted European car service & repairs.">
+    <meta property="og:title" content="Peter Hallworth Motors - German Car Specialist Homebush Sydney">
+    <meta property="og:description"
+        content="Expert servicing for BMW, Mercedes-Benz, Audi, Volkswagen, Porsche & More in Sydney Inner West. Professional German car mechanics you can trust.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://peterhallworthmotors.com.au">
+    <meta name="keywords" content="German car service, BMW service, Mercedes service, Audi service, Volkswagen service, Porsche service, Homebush mechanic, Sydney Inner West">
+    <meta name="author" content="Peter Hallworth Motors">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://peterhallworthmotors.com.au">
+    <style>
+        :root {
+            --primary-dark: #1a1a1a;
+            --secondary-dark: #2d2d2d;
+            --accent-red: #c41e3a;
+            --accent-blue: #4a5568;
+            --text-light: #ffffff;
+            --text-gray: #a0aec0;
+            --border-gray: #3a3a3a;
+            --hover-red: #a01828;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background-color: var(--primary-dark);
+            color: var(--text-light);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background-color: rgba(26, 26, 26, 0.95);
+            -webkit-backdrop-filter: blur(10px);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            border-bottom: 1px solid var(--border-gray);
+        }
+
+        .header-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 2rem;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--text-light);
+            letter-spacing: -0.5px;
+        }
+
+        .logo span {
+            color: var(--accent-red);
+        }
+
+        nav {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        nav a {
+            color: var(--text-gray);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: var(--text-light);
+        }
+
+        .cta-button {
+            background-color: var(--accent-red);
+            color: var(--text-light);
+            padding: 0.75rem 1.5rem;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+            border: none;
+            cursor: pointer;
+            display: inline-block;
+        }
+
+        .cta-button:hover {
+            background-color: var(--hover-red);
+            transform: translateY(-2px);
+        }
+
+        .mobile-menu {
+            display: none;
+            flex-direction: column;
+            gap: 0.3rem;
+            cursor: pointer;
+        }
+
+        .mobile-menu span {
+            width: 25px;
+            height: 3px;
+            background-color: var(--text-light);
+            transition: 0.3s;
+        }
+
+.hero {
+    padding: 4rem 2rem;
+    text-align: center;
+    background: linear-gradient(rgba(26, 26, 26, 0.85), rgba(26, 26, 26, 0.85)),
+                url('images/german-cars1.jpg');
+    background-size: cover;
+    background-position: center;
+    background-color: #111;
+    min-height: 80vh;
+    max-height: 800px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+}
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(196, 30, 58, 0.1) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .hero-content {
+            max-width: 900px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            line-height: 1.1;
+            letter-spacing: -1px;
+        }
+
+        .hero h1 span {
+            color: var(--accent-red);
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            color: var(--text-gray);
+            margin-bottom: 2.5rem;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .secondary-button {
+            background-color: transparent;
+            border: 2px solid var(--text-light);
+            color: var(--text-light);
+            padding: 0.75rem 1.5rem;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .secondary-button:hover {
+            background-color: var(--text-light);
+            color: var(--primary-dark);
+        }
+
+        .trust-indicators {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            padding: 3rem 2rem;
+            background-color: var(--secondary-dark);
+            flex-wrap: wrap;
+        }
+
+        .trust-item {
+            text-align: center;
+        }
+
+        .trust-item h3 {
+            font-size: 1.1rem;
+            color: var(--accent-red);
+            margin-bottom: 0.5rem;
+        }
+
+        .trust-item p {
+            color: var(--text-gray);
+        }
+
+        section {
+            padding: 5rem 2rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            text-align: center;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: var(--text-gray);
+            margin-bottom: 3rem;
+            font-size: 1.1rem;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .service-card {
+            background-color: var(--secondary-dark);
+            padding: 2rem;
+            border-radius: 8px;
+            border: 1px solid var(--border-gray);
+            transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent-red);
+            box-shadow: 0 8px 25px rgba(196, 30, 58, 0.2);
+        }
+
+        .service-card h3 {
+            color: var(--accent-red);
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+
+        .service-card p {
+            color: var(--text-gray);
+        }
+
+        .why-choose {
+            background-color: var(--secondary-dark);
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .feature {
+            text-align: center;
+        }
+
+        .feature-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--accent-red) 0%, #8b0000 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+            font-size: 2rem;
+            box-shadow: 0 4px 15px rgba(196, 30, 58, 0.3);
+        }
+
+        .feature-icon svg {
+            width: 40px;
+            height: 40px;
+            fill: var(--text-light);
+        }
+
+        .feature h3 {
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+
+        .feature p {
+            color: var(--text-gray);
+        }
+
+        .brands-grid {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .brand-item {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--text-gray);
+            transition: all 0.3s ease;
+            padding: 1rem 2rem;
+            border: 2px solid var(--border-gray);
+            border-radius: 8px;
+        }
+
+        .brand-item:hover {
+            color: var(--text-light);
+            border-color: var(--accent-red);
+            transform: scale(1.05);
+        }
+
+        .about-section {
+            background: linear-gradient(135deg, var(--primary-dark) 0%, var(--secondary-dark) 100%);
+        }
+
+        .about-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .about-image {
+            width: 100%;
+            height: 400px;
+            background: linear-gradient(135deg, var(--secondary-dark) 0%, var(--border-gray) 100%);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-gray);
+            font-size: 1.1rem;
+            border: 2px solid var(--border-gray);
+        }
+
+        .about-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .about-content {
+            text-align: left;
+        }
+
+        .about-content p {
+            color: var(--text-gray);
+            font-size: 1.1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .about-container img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 8px;
+            border: 2px solid var(--border-gray);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .testimonials-wrapper {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .overall-rating {
+            text-align: center;
+            margin-bottom: 3rem;
+            padding: 2rem;
+            background-color: var(--secondary-dark);
+            border-radius: 8px;
+            border: 2px solid var(--border-gray);
+        }
+
+        .overall-rating h3 {
+            font-size: 3rem;
+            color: var(--accent-red);
+            margin-bottom: 0.5rem;
+        }
+
+        .overall-rating .stars {
+            color: #fbbf24;
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .overall-rating p {
+            color: var(--text-gray);
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .testimonial-card {
+            background-color: var(--secondary-dark);
+            padding: 2rem;
+            border-radius: 8px;
+            border-left: 4px solid var(--accent-red);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .testimonial-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .stars {
+            color: #fbbf24;
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+        }
+
+        .testimonial-text {
+            color: var(--text-gray);
+            margin-bottom: 1rem;
+            font-style: italic;
+        }
+
+        .testimonial-author {
+            font-weight: 600;
+            color: var(--text-light);
+        }
+
+        .testimonial-date {
+            color: var(--text-gray);
+            font-size: 0.9rem;
+        }
+
+        .contact-section {
+            background-color: var(--secondary-dark);
+        }
+
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .contact-info h3 {
+            color: var(--accent-red);
+            margin-bottom: 1.5rem;
+            font-size: 1.5rem;
+        }
+
+        .info-item {
+            margin-bottom: 1.5rem;
+        }
+
+        .info-item h4 {
+            color: var(--text-light);
+            margin-bottom: 0.5rem;
+        }
+
+        .info-item p,
+        .info-item a {
+            color: var(--text-gray);
+            text-decoration: none;
+        }
+
+        .info-item a:hover {
+            color: var(--accent-red);
+        }
+
+        .map-container {
+            width: 100%;
+            height: 350px;
+            border-radius: 8px;
+            overflow: hidden;
+            margin-top: 2rem;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .form-group label {
+            margin-bottom: 0.5rem;
+            color: var(--text-light);
+            font-weight: 500;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            padding: 0.75rem;
+            background-color: var(--primary-dark);
+            border: 1px solid var(--border-gray);
+            border-radius: 4px;
+            color: var(--text-light);
+            font-family: inherit;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--accent-red);
+        }
+
+        .form-group textarea {
+            min-height: 150px;
+            resize: vertical;
+        }
+
+        .form-error {
+            color: var(--accent-red);
+            font-size: 0.9rem;
+            margin-top: 0.25rem;
+            display: none;
+        }
+
+        .form-success {
+            background-color: #2d5016;
+            color: var(--text-light);
+            padding: 1.5rem;
+            border-radius: 8px;
+            text-align: center;
+            border: 2px solid #4a7c25;
+        }
+
+        footer {
+            background-color: var(--primary-dark);
+            border-top: 1px solid var(--border-gray);
+            padding: 3rem 2rem 2rem;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h4 {
+            color: var(--accent-red);
+            margin-bottom: 1rem;
+        }
+
+        .footer-section p,
+        .footer-section a {
+            color: var(--text-gray);
+            text-decoration: none;
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-section a:hover {
+            color: var(--text-light);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid var(--border-gray);
+            color: var(--text-gray);
+            font-size: 0.9rem;
+        }
+
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        @media (max-width: 1024px) {
+            .header-container {
+                padding: 1rem 1.5rem;
+            }
+
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .services-grid {
+                grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            }
+
+            .about-container {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .about-container img {
+                height: 300px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .header-container {
+                padding: 1rem;
+                flex-wrap: nowrap;
+            }
+
+            .logo {
+                font-size: 1.2rem;
+                flex-shrink: 0;
+            }
+
+            nav {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background-color: var(--primary-dark);
+                flex-direction: column;
+                padding: 1rem;
+                border-bottom: 1px solid var(--border-gray);
+            }
+
+            nav.active {
+                display: flex;
+            }
+
+            .mobile-menu {
+                display: flex;
+                flex-shrink: 0;
+            }
+
+            .hero {
+                padding: 6rem 1rem 3rem;
+                background-attachment: scroll;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero p {
+                font-size: 1.1rem;
+            }
+
+            .trust-indicators {
+                gap: 1.5rem;
+                padding: 2rem 1rem;
+            }
+
+            h2 {
+                font-size: 2rem;
+            }
+
+            section {
+                padding: 3rem 1rem;
+            }
+
+            .contact-container {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .brands-grid {
+                gap: 1.5rem;
+            }
+
+            .brand-item {
+                font-size: 1.5rem;
+                padding: 0.75rem 1.5rem;
+            }
+
+            .about-content {
+                text-align: center;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero {
+                padding: 5rem 1rem 2rem;
+                min-height: 70vh;
+            }
+
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+
+            .hero p {
+                font-size: 1rem;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+                gap: 0.5rem;
+            }
+
+            .trust-indicators {
+                padding: 1.5rem 1rem;
+                gap: 1rem;
+            }
+
+            .trust-item h3 {
+                font-size: 1rem;
+            }
+
+            h2 {
+                font-size: 1.8rem;
+            }
+
+            section {
+                padding: 2rem 1rem;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .about-container img {
+                height: 250px;
+            }
+
+            .testimonials-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-container {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+        }
+
+        @media (min-width: 1920px) {
+
+            .header-container,
+            section,
+            .footer-content {
+                max-width: 1600px;
+            }
+
+            .hero h1 {
+                font-size: 4rem;
+            }
+
+            .hero {
+                max-height: 1000px;
+            }
+
+            h2 {
+                font-size: 3rem;
+            }
+        }
+
+        @media (min-width: 1440px) {
+            .hero {
+                min-height: 60vh;
+            }
+        }
+
+        @media (orientation: portrait) and (max-width: 1024px) {
+            .header-container {
+                padding: 0.875rem 1rem;
+            }
+
+            .logo {
+                font-size: 1.3rem;
+            }
+
+            nav a {
+                padding: 0.75rem 0;
+            }
+        }
+
+        @media (min-height: 1200px) {
+            .hero {
+                max-height: 800px;
+            }
+        }
+    </style>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "AutoRepair",
+        "name": "Peter Hallworth Motors",
+        "description": "Expert German car mechanic specializing in BMW, Mercedes-Benz, Audi, Volkswagen and Porsche servicing in Sydney Inner West",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "15 The Crescent",
+            "addressLocality": "Homebush",
+            "addressRegion": "NSW",
+            "postalCode": "2140",
+            "addressCountry": "AU"
+        },
+        "telephone": "+61-2-9746-6533",
+        "email": "info@peterhallworthmotors.com.au",
+        "url": "https://peterhallworthmotors.com.au",
+        "priceRange": "$$",
+        "openingHours": "Mo-Fr 08:00-17:00",
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.8",
+            "reviewCount": "72"
+        },
+        "areaServed": {
+            "@type": "City",
+            "name": "Sydney Inner West"
+        }
+    }
+    </script>
+</head>
+
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo">Peter Hallworth <span>Motors</span></div>
+            <nav id="nav">
+                <a href="#services">Services</a>
+                <a href="#why-choose">Why Choose Us</a>
+                <a href="#about">About</a>
+                <a href="#testimonials">Reviews</a>
+                <a href="#contact">Contact</a>
+                <a href="tel:0297466533" class="cta-button">Book Appointment</a>
+            </nav>
+            <div class="mobile-menu" id="mobileMenu" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Sydney's Trusted <span>German Car</span> Specialists</h1>
+                <p>Expert servicing and repairs for BMW, Mercedes-Benz, Audi, Volkswagen and Porsche in the Inner West
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="cta-button">Get a Quote</a>
+                    <a href="tel:0297466533" class="secondary-button">Call (02) 9746 6533</a>
+                </div>
+            </div>
+        </section>
+
+        <div class="trust-indicators">
+            <div class="trust-item">
+                <h3>Decades of Experience</h3>
+                <p>Trusted expertise since day one</p>
+            </div>
+            <div class="trust-item">
+                <h3>German Car Specialists</h3>
+                <p>Exclusive European vehicle focus</p>
+            </div>
+            <div class="trust-item">
+                <h3>Servicing Sydney Inner West</h3>
+                <p>Homebush and surrounding suburbs</p>
+            </div>
+        </div>
+
+        <section id="services">
+            <h2>Our Services</h2>
+            <p class="section-subtitle">Comprehensive care for your European vehicle</p>
+            <div class="services-grid fade-in">
+                <div class="service-card">
+                    <h3>Logbook Servicing</h3>
+                    <p>Manufacturer-compliant servicing that maintains your warranty and keeps your German vehicle
+                        performing at its peak with genuine or OEM-equivalent parts.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Advanced Diagnostics</h3>
+                    <p>State-of-the-art diagnostic equipment specifically calibrated for European vehicles to accurately
+                        identify and resolve complex electronic and mechanical issues.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Brake & Suspension</h3>
+                    <p>Precision brake system servicing and suspension repairs to ensure optimal stopping power and
+                        handling characteristics your German car was engineered to deliver.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Engine & Transmission</h3>
+                    <p>Expert engine repairs and transmission servicing from mechanics who understand the sophisticated
+                        engineering of German powertrains and drivetrains.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Electrical Systems</h3>
+                    <p>Comprehensive electrical diagnostics and repairs for complex German vehicle systems including
+                        sensors, modules, lighting, and infotainment systems.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Air Conditioning</h3>
+                    <p>Complete air conditioning service, repair and re-gassing to keep your cabin comfortable
+                        year-round with refrigerant handling for all European vehicle systems.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Performance Tuning</h3>
+                    <p>Professional performance optimization and tuning services to safely enhance the already
+                        impressive capabilities of your German performance vehicle.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Pre-Purchase Inspections</h3>
+                    <p>Thorough independent inspections before you buy, providing detailed assessment reports on the
+                        mechanical condition and history of used German vehicles.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="why-choose" class="why-choose">
+            <h2>Why Choose Peter Hallworth Motors</h2>
+            <p class="section-subtitle">Precision workmanship you can trust</p>
+            <div class="features-grid fade-in">
+                <div class="feature">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="currentColor"
+                                stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <h3>Specialized Expertise</h3>
+                    <p>We exclusively service German vehicles, which means our mechanics know every intricate detail of
+                        BMW, Mercedes-Benz, Audi, Volkswagen and Porsche engineering inside and out.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none" />
+                            <circle cx="12" cy="12" r="3" fill="currentColor" />
+                            <line x1="12" y1="2" x2="12" y2="6" stroke="currentColor" stroke-width="2" />
+                            <line x1="12" y1="18" x2="12" y2="22" stroke="currentColor" stroke-width="2" />
+                            <line x1="2" y1="12" x2="6" y2="12" stroke="currentColor" stroke-width="2" />
+                            <line x1="18" y1="12" x2="22" y2="12" stroke="currentColor" stroke-width="2" />
+                        </svg>
+                    </div>
+                    <h3>Complete Transparency</h3>
+                    <p>Clear explanations, detailed quotes, and photos of work completed. You'll always know exactly
+                        what your vehicle needs and why, with no surprise charges.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+                                stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <h3>Precision Workmanship</h3>
+                    <p>German vehicles demand precision engineering and that's exactly what we deliver. Every service
+                        meets the exacting standards your European car deserves.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"
+                                stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <path d="M9 10h.01M15 10h.01M9.5 14c.5.5 1.5 1 2.5 1s2-.5 2.5-1" stroke="currentColor"
+                                stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <h3>Honest Expert Advice</h3>
+                    <p>We prioritize what your vehicle actually needs over unnecessary services. Our reputation is built
+                        on integrity, honest recommendations, and long-term relationships.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="brands">
+            <h2>Brands We Service</h2>
+            <p class="section-subtitle">European excellence is our specialty</p>
+            <div class="brands-grid fade-in">
+                <div class="brand-item">BMW</div>
+                <div class="brand-item">Mercedes-Benz</div>
+                <div class="brand-item">Audi</div>
+                <div class="brand-item">Volkswagen</div>
+                <div class="brand-item">Porsche</div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <h2>About Peter Hallworth Motors</h2>
+            <p class="section-subtitle">Decades of dedication to German automotive excellence</p>
+            <div class="about-container fade-in">
+                <img src="images/workshop.jpg" alt="Peter Hallworth Motors workshop in Homebush" loading="lazy">
+                <div class="about-content">
+                    <p>Peter Hallworth Motors has been the Inner West's go-to destination for German vehicle servicing
+                        and repairs for decades. Located in Homebush, we've built our reputation on a simple philosophy:
+                        treat every vehicle with the precision and care its German engineers intended.</p>
+                    <p>What started as a passion for European automotive excellence has grown into a trusted workshop
+                        where Sydney's BMW, Mercedes-Benz, Audi, Volkswagen and Porsche owners know their vehicles are
+                        in expert hands. Our team doesn't just fix cars—we understand the sophisticated engineering that
+                        makes German vehicles exceptional.</p>
+                    <p>We've seen the industry change dramatically over the years, but our commitment hasn't wavered:
+                        honest advice, transparent service, and workmanship that honours the quality built into every
+                        European vehicle that enters our workshop.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonials">
+            <h2>What Our Clients Say</h2>
+            <p class="section-subtitle">Trusted by Sydney's German car owners</p>
+            <div class="testimonials-wrapper fade-in">
+                <div class="overall-rating">
+                    <h3>4.8</h3>
+                    <div class="stars">★★★★★</div>
+                    <p>Based on 72 Google reviews</p>
+                </div>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p class="testimonial-text">I know Peter for 20 years and his work is beyond expectation. In
+                            this current world where only money matters, Peter is an exception. His work and his
+                            friendly attitude to assist and help requires a salute. He has rightfully earned a goodwill
+                            with his clients which is so valuable.</p>
+                        <p class="testimonial-author">Thamo Sornalingam</p>
+                        <p class="testimonial-date">1 month ago</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p class="testimonial-text">Peter did an incredible job with my car. My ZF gearbox needed
+                            servicing. The car's running smoother than ever before after his work. It's extremely well
+                            priced too!</p>
+                        <p class="testimonial-author">Prathyush Natarajan</p>
+                        <p class="testimonial-date">3 months ago</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p class="testimonial-text">For a first experience with a mechanic in Sydney, I could not have
+                            asked for better! Peter is a crafty mechanic and an honest man. Thank you again from the
+                            bottom of my heart!</p>
+                        <p class="testimonial-author">Louis van Heerden</p>
+                        <p class="testimonial-date">8 months ago</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p class="testimonial-text">Peter is a great mechanic and always ready to assist.</p>
+                        <p class="testimonial-author">Shampa Mukherjee</p>
+                        <p class="testimonial-date">6 months ago</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p class="testimonial-text">After my VW care plan ended, I have been looking for new place for
+                            car service. My first visit. Peter is very friendly, I personally think is a reason price
+                            for a car service. I have had good first experience. Thank you Peter.</p>
+                        <p class="testimonial-author">Annie Time</p>
+                        <p class="testimonial-date">1 year ago</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p class="testimonial-text">Definitely would recommend it. Genuine parts and reasonable charges
+                            for the car service.</p>
+                        <p class="testimonial-author">Ali</p>
+                        <p class="testimonial-date">1 year ago</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p class="testimonial-text">Peter is one of the best - maintaining high class mechanical work.
+                        </p>
+                        <p class="testimonial-author">Saleem Qasim</p>
+                        <p class="testimonial-date">1 year ago</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p class="testimonial-text">The most lovely man will always help so kind. Car is always healthy
+                            after Peter checks.</p>
+                        <p class="testimonial-author">Jane Kennedy</p>
+                        <p class="testimonial-date">2 years ago</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p class="testimonial-text">Finally I found an experienced, trustworthy, honest and very
+                            reasonably priced mechanic for my German car. Thank you Peter!</p>
+                        <p class="testimonial-author">Kalyani Fernando</p>
+                        <p class="testimonial-date">2 years ago</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <h2>Get In Touch</h2>
+            <p class="section-subtitle">Visit our Homebush workshop or send us a message</p>
+            <div class="contact-container">
+                <div class="contact-info fade-in">
+                    <h3>Contact Information</h3>
+                    <div class="info-item">
+                        <h4>Address</h4>
+                        <p>15 The Crescent<br>Homebush NSW 2140</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>Phone</h4>
+                        <p><a href="tel:0297466533">(02) 9746 6533</a></p>
+                    </div>
+                    <div class="info-item">
+                        <h4>Email</h4>
+                        <p><a href="mailto:info@peterhallworthmotors.com.au">info@peterhallworthmotors.com.au</a></p>
+                    </div>
+                    <div class="info-item">
+                        <h4>Opening Hours</h4>
+                        <p>Monday - Friday: 8:00am - 5:00pm<br>
+                            Saturday & Sunday: Closed<br>
+                            <small style="color: var(--text-gray);">Holiday hours may vary</small>
+                        </p>
+                    </div>
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps?q=15+The+Crescent+Homebush+NSW+2140&output=embed"
+                            loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+                <div class="fade-in">
+                    <form class="contact-form" id="contactForm" method="POST" action="https://api.web3forms.com/submit">
+                        <input type="hidden" name="access_key" value="ed7e0e1d-c352-4e45-80e9-7ad465c41cf2" />
+                        <input type="hidden" name="subject" value="New Contact Form Submission from Peter Hallworth Motors" />
+                        <p style="display: none;">
+                            <label>Don't fill this out if you're human: <input name="bot-field" /></label>
+                        </p>
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required aria-required="true">
+                            <span class="form-error" id="nameError">Please enter your name</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required aria-required="true">
+                            <span class="form-error" id="emailError">Please enter a valid email address</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required aria-required="true">
+                            <span class="form-error" id="phoneError">Please enter your phone number</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message *</label>
+                            <textarea id="message" name="message" required aria-required="true"></textarea>
+                            <span class="form-error" id="messageError">Please enter your message</span>
+                        </div>
+                        <button type="submit" class="cta-button">Send Message</button>
+                    </form>
+                    <div id="formSuccess" class="form-success" style="display: none;">
+                        <h3 style="margin-bottom: 0.5rem;">Thank you for your message!</h3>
+                        <p>We'll get back to you shortly via phone or email to discuss your car servicing needs.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Peter Hallworth Motors</h4>
+                <p>Sydney Inner West's trusted German car specialists serving Homebush and surrounding suburbs for
+                    decades. Expert servicing for BMW, Mercedes-Benz, Audi, Volkswagen and Porsche vehicles with
+                    precision workmanship and honest advice.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Service Areas</h4>
+                <p>Homebush</p>
+                <p>Strathfield</p>
+                <p>Burwood</p>
+                <p>Concord</p>
+                <p>Rhodes</p>
+                <p>Sydney Inner West</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <a href="#services">Our Services</a>
+                <a href="#why-choose">Why Choose Us</a>
+                <a href="#about">About Us</a>
+                <a href="#testimonials">Reviews</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Details</h4>
+                <p>15 The Crescent<br>Homebush NSW 2140</p>
+                <p>Phone: <a href="tel:0297466533">(02) 9746 6533</a></p>
+                <p>Email: <a href="mailto:info@peterhallworthmotors.com.au">info@peterhallworthmotors.com.au</a></p>
+                <p>Monday - Friday: 8:00am - 5:00pm</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Peter Hallworth Motors. All rights reserved. Expert German car servicing in Homebush, Sydney
+                Inner West.</p>
+        </div>
+    </footer>
+
+    <script>
+        const mobileMenu = document.getElementById('mobileMenu');
+        const nav = document.getElementById('nav');
+
+        mobileMenu.addEventListener('click', () => {
+            nav.classList.toggle('active');
+        });
+
+        document.querySelectorAll('nav a').forEach(link => {
+            link.addEventListener('click', () => {
+                nav.classList.remove('active');
+            });
+        });
+
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+
+        const contactForm = document.getElementById('contactForm');
+        const formSuccess = document.getElementById('formSuccess');
+
+        contactForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            const name = document.getElementById('name');
+            const email = document.getElementById('email');
+            const phone = document.getElementById('phone');
+            const message = document.getElementById('message');
+
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            const phoneRegex = /^[\d\s\-\+\(\)]{8,}$/;
+
+            if (
+                name.value.trim() === '' ||
+                !emailRegex.test(email.value.trim()) ||
+                !phoneRegex.test(phone.value.trim()) ||
+                message.value.trim() === ''
+            ) {
+                return;
+            }
+
+            const formData = new FormData(contactForm);
+
+            const response = await fetch(contactForm.action, {
+                method: 'POST',
+                body: formData
+            });
+
+            const data = await response.json();
+
+            if (data.success) {
+                contactForm.reset();
+                contactForm.style.display = 'none';
+                formSuccess.style.display = 'block';
+            } else {
+                alert(data.message || 'Something went wrong. Please try again or call us.');
+            }
+        });
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const headerOffset = 80;
+                    const elementPosition = target.getBoundingClientRect().top;
+                    const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
+                    window.scrollTo({
+                        top: offsetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
